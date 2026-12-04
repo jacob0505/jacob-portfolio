@@ -6,5 +6,5 @@ export const education: Education = {
   school: "University Malaysia Sabah",
   startDate: "2022",
   endDate: "2026",
-  cgpa: "3.61 / 4.00",
+  cgpa: "3.66 / 4.00",
 };
